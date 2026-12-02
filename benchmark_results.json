@@ -1,0 +1,89 @@
+{
+  "total": 8,
+  "passed": 6,
+  "accuracy": 75.0,
+  "avg_latency_ms": 1196.73,
+  "avg_tokens_per_second": 139.94,
+  "results": [
+    {
+      "category": "Arithmetic",
+      "prompt": "What is 12 multiplied by 8? Return only the number.",
+      "expected": "96",
+      "passed": true,
+      "answer": "96",
+      "latency_ms": 3554.04,
+      "tokens": 3,
+      "tokens_per_second": 96.9
+    },
+    {
+      "category": "Arithmetic",
+      "prompt": "What is 144 divided by 12? Return only the number.",
+      "expected": "12",
+      "passed": true,
+      "answer": "12",
+      "latency_ms": 5454.93,
+      "tokens": 3,
+      "tokens_per_second": 22.66
+    },
+    {
+      "category": "Knowledge",
+      "prompt": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "passed": true,
+      "answer": "The capital of Japan is Tokyo.",
+      "latency_ms": 137.23,
+      "tokens": 8,
+      "tokens_per_second": 155.5
+    },
+    {
+      "category": "Knowledge",
+      "prompt": "Which planet is known as the Red Planet?",
+      "expected": "Mars",
+      "passed": true,
+      "answer": "The planet known as the Red Planet is Mars.",
+      "latency_ms": 114.93,
+      "tokens": 11,
+      "tokens_per_second": 139.43
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Return only the word hello in uppercase.",
+      "expected": "HELLO",
+      "passed": true,
+      "answer": "HELLO",
+      "latency_ms": 44.0,
+      "tokens": 3,
+      "tokens_per_second": 172.19
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Return only the number 42.",
+      "expected": "42",
+      "passed": true,
+      "answer": "42",
+      "latency_ms": 40.59,
+      "tokens": 3,
+      "tokens_per_second": 184.13
+    },
+    {
+      "category": "Structured Output",
+      "prompt": "Return only JSON: {\"status\":\"success\"}",
+      "expected": "{\"status\":\"success\"}",
+      "passed": false,
+      "answer": "```json\n{\n  \"status\": \"success\"\n}\n```",
+      "latency_ms": 105.87,
+      "tokens": 14,
+      "tokens_per_second": 169.24
+    },
+    {
+      "category": "Structured Output",
+      "prompt": "Return only a JSON array containing 1, 2 and 3.",
+      "expected": "[1,2,3]",
+      "passed": false,
+      "answer": "```json\n[1, 2, 3]\n```",
+      "latency_ms": 122.24,
+      "tokens": 14,
+      "tokens_per_second": 179.49
+    }
+  ]
+}
